@@ -63,8 +63,8 @@ const INSIDER_NAMES = new Set(['Adam Schefter', 'Ian Rapoport', 'Tom Pelissero',
 export const DEFAULT_SOURCES: NewsSource[] = [
   // National: insiders are trusted and auto-push when the match is confident.
   x('AdamSchefter', 'Adam Schefter', 'trusted', 'insider', 'NFL insider, ESPN'),
-  x('RapSheet', 'Ian Rapoport', 'trusted', 'insider', 'NFL insider, NFL Network'),
-  x('TomPelissero', 'Tom Pelissero', 'trusted', 'insider', 'NFL insider, NFL Network'),
+  x('RapSheet', 'Ian Rapoport', 'trusted', 'insider', 'NFL insider, NFL Network / ESPN'),
+  x('TomPelissero', 'Tom Pelissero', 'trusted', 'insider', 'NFL insider, The Ringer / Netflix Sports'),
   x('MikeGarafolo', 'Mike Garafolo', 'trusted', 'insider', 'NFL insider, NFL Network'),
   x('JFowlerESPN', 'Jeremy Fowler', 'trusted', 'insider', 'NFL insider, ESPN'),
   x('FieldYates', 'Field Yates', 'trusted', 'insider', 'NFL analyst, ESPN'),
